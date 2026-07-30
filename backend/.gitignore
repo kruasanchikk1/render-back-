@@ -39,3 +39,4 @@ credentials.json
 token.json
 *.jsoncredentials.json
 token.json
+voice2action.db
